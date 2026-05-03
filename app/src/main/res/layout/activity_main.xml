@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Заголовок СЕРВИС -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="=== УПРАВЛЕНИЕ СЕРВИСОМ ==="
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnStartService"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Запустить сервис"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnStopService"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Остановить сервис" />
+        </LinearLayout>
+
+        <!-- Заголовок ДИАЛОГИ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="=== ДИАЛОГОВЫЕ ОКНА ==="
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Кнопки для диалогов -->
+        <Button
+            android:id="@+id/btnAlertDialog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. AlertDialog (Подтверждение)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnDatePickerDialog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. DatePickerDialog (Выбор даты)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnTimePickerDialog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. TimePickerDialog (Выбор времени)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnCustomDialog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Custom Dialog (Ввод имени)"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Текстовые поля для отображения выбранных данных -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--- РЕЗУЛЬТАТЫ ИЗ ДИАЛОГОВ ---"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvDateResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Дата: не выбрана"
+            android:padding="8dp"
+            android:background="#f0f0f0"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvTimeResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Время: не выбрано"
+            android:padding="8dp"
+            android:background="#f0f0f0"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvNameResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Имя: не введено"
+            android:padding="8dp"
+            android:background="#f0f0f0" />
+
+        <!-- Статус сервиса -->
+        <TextView
+            android:id="@+id/tvServiceStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Статус сервиса: не запущен"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:padding="12dp"
+            android:background="#e0e0e0" />
+
+        <!-- Секундомер -->
+        <TextView
+            android:id="@+id/tvTimerValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⏱ Время: 00:00:00"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:padding="12dp"
+            android:background="#2196F3"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnGoToWorkManager"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Перейти к WorkManager (Часть 2)"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#9C27B0" />
+
+    </LinearLayout>
+</ScrollView>

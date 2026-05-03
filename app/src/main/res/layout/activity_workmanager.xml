@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="=== РАБОТА С WORKMANAGER ==="
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnSequential"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Запустить 3 задачи ПОСЛЕДОВАТЕЛЬНО"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnParallel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Запустить 2 задачи ПАРАЛЛЕЛЬНО"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnLoadImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. Загрузить картинку (picsum.photos)"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnLoadDog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Загрузить картинку (random.dog)"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#FF9800" />
+
+    <!-- Область для отображения статуса задач -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="--- СТАТУС ВЫПОЛНЕНИЯ ---"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="200dp">
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ожидание действий..."
+            android:padding="12dp"
+            android:background="#f0f0f0"
+            android:textSize="12sp" />
+    </ScrollView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="--- ЗАГРУЖЕННОЕ ИЗОБРАЖЕНИЕ ---"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <ImageView
+        android:id="@+id/ivImage"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:scaleType="centerInside"
+        android:background="#e0e0e0"
+        android:src="@android:drawable/ic_menu_gallery" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+</LinearLayout>
